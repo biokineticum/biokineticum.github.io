@@ -1,0 +1,9 @@
+# agents.txt
+# Standard: https://agents-txt.com
+# JSON: https://biokineticum.com/agents.json
+
+# Biokineticum — physiotherapy, sport science and biomechanics lab.
+# Paid skills are sold on Agensi. This site publishes a free discovery skill
+# and points agents at the Agensi listings. Ask the user before buying.
+
+Skills: https://biokineticum.com/.well-known/agent-skills/biomechanics-lab-skills/SKILL.md
