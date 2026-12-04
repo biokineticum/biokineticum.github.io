@@ -254,13 +254,13 @@
    </url>
    <url>
       <loc>https://biokineticum.com/publications-en.html</loc>
-      <lastmod>2026-09-26</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://biokineticum.com/publikacje.html</loc>
-      <lastmod>2026-09-26</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
    </url>
@@ -422,13 +422,13 @@
    </url>
    <url>
       <loc>https://biokineticum.com/blog/index-pl.html</loc>
-      <lastmod>2026-09-26</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
    </url>
    <url>
       <loc>https://biokineticum.com/blog/</loc>
-      <lastmod>2026-09-26</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
    </url>
@@ -531,6 +531,18 @@
    <url>
       <loc>https://biokineticum.com/blog/meaningfulness-anxiety-tkd-salutogenic.html</loc>
       <lastmod>2026-09-26</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.6</priority>
+   </url>
+   <url>
+      <loc>https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.6</priority>
+   </url>
+   <url>
+      <loc>https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html</loc>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
    </url>
