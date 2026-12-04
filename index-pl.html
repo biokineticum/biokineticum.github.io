@@ -227,7 +227,7 @@
     <section id="ai-agent-skills" class="container" style="padding: 4rem 2rem; scroll-margin-top: 100px;">
         <div class="section-title">
             <h2>Skille dla agentów AI</h2>
-            <p>Sześć skilli dla agentów AI na marketplace <a href="https://agensi.io" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Agensi</a>, przygotowanych z myślą o fizjoterapii, nauce o sporcie i biomechanice. Działają lokalnie na Twoich plikach. Video 2D Joint Angle Extractor jest za darmo; pozostałe pięć kosztuje 5&nbsp;$ jednorazowo. Pakiet Biokineticum Lab Kit to 19&nbsp;$ (było 25&nbsp;$) i obejmuje pięć płatnych skilli oraz darmowy skill wideo.</p>
+            <p>Siedem skilli dla agentów AI na marketplace <a href="https://agensi.io" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Agensi</a>, przygotowanych z myślą o fizjoterapii, nauce o sporcie i biomechanice. Działają lokalnie na Twoich plikach. Video 2D Joint Angle Extractor jest za darmo; pozostałe sześć kosztuje 5&nbsp;$ jednorazowo. Pakiet Biokineticum Lab Kit to 19&nbsp;$ (było 25&nbsp;$) i obejmuje pięć pierwotnych płatnych skilli oraz darmowy skill wideo. Noraxon Strike Analyzer jest sprzedawany osobno.</p>
         </div>
 
         <div class="grid-3">
@@ -265,6 +265,20 @@
                     <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">Wykrywa potencjalne szczyty przyspieszenia w wybranych kolumnach lokalnych plików CSV lub Excel w stylu Noraxon.</p>
                 </div>
                 <a href="https://agensi.io/skills/noraxon-acceleration-event-detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 1.5rem; width: 100%; text-align: center;">Zobacz na Agensi</a>
+            </div>
+
+            <!-- Nowy skill: adres Agensi to PLACEHOLDER (https://agensi.io/skills/noraxon-strike-analyzer). Potwierdzić slug, gdy listing będzie publiczny. Nie wchodzi do pakietu Lab Kit. -->
+            <div class="card" id="skill-noraxon-strike-analyzer" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                <div>
+                    <h3>Noraxon Strike Analyzer (Force Plate + IMU)</h3>
+                    <div style="margin-bottom: 1rem;">
+                        <span style="background: var(--primary); color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">5&nbsp;$</span>
+                        <span style="color: var(--text-muted); font-size: 0.85rem;"> jednorazowo</span>
+                    </div>
+                    <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">Dzieli nagrania Noraxon Ultium z wieloma uderzeniami na zdarzenia z platformy siłowej lub IMU, a następnie wyznacza siłę szczytową, czas kontaktu i scałkowaną prędkość, z filtracją o zerowym przesunięciu fazowym i wykresami kontrolnymi.</p>
+                    <p style="text-align: justify; font-size: 0.85rem; line-height: 1.5; color: var(--text-muted);">Autorzy: Dariusz Mosler i Tomasz Góra.</p>
+                </div>
+                <a href="https://agensi.io/skills/noraxon-strike-analyzer" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 1.5rem; width: 100%; text-align: center;">Zobacz na Agensi</a>
             </div>
 
             <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
@@ -308,7 +322,7 @@
                 <div style="flex: 1; min-width: 260px;">
                     <span style="background: var(--primary); color: white; padding: 0.2rem 0.7rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">PAKIET</span>
                     <h3 style="margin-top: 0.75rem; margin-bottom: 0.75rem;">Biokineticum Lab Kit</h3>
-                    <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">Pięć płatnych skilli razem za 19&nbsp;$, plus darmowy Video 2D Joint Angle Extractor. Wszystkie sześć działają lokalnie na Twoich plikach przez agenta AI podłączonego do Agensi.</p>
+                    <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">Pięć pierwotnych płatnych skilli razem za 19&nbsp;$, plus darmowy Video 2D Joint Angle Extractor. Wszystkie sześć z pakietu działają lokalnie na Twoich plikach przez agenta AI podłączonego do Agensi. Noraxon Strike Analyzer jest sprzedawany osobno.</p>
                 </div>
                 <div style="display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 0.85rem; min-width: 200px;">
                     <div>
@@ -326,7 +340,7 @@
     <section id="examples-proof" class="container" style="padding: 4rem 2rem; scroll-margin-top: 100px;">
         <div class="section-title">
             <h2>Przykłady na prawdziwych danych</h2>
-            <p>Publiczne przykłady użycia wszystkich sześciu skilli na prawdziwych danych są na GitHubie: pliki wejściowe, wyniki i — tam, gdzie przykład ma wykres — wykresy. Foldery płatnych skilli pokazują tylko wyniki (bez skryptów samego skilla). Darmowy przykład Video 2D zawiera także swoje skrypty. <a href="https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Zobacz folder z przykładami</a>.</p>
+            <p>Przykłady użycia skilli laboratoryjnych na prawdziwych danych. Przykłady pierwszych sześciu skilli są publiczne na GitHubie: pliki wejściowe, wyniki i — tam, gdzie przykład ma wykres — wykresy. Foldery płatnych skilli pokazują tylko wyniki (bez skryptów samego skilla). Darmowy przykład Video 2D zawiera także swoje skrypty. Przykład Noraxon Strike Analyzer poniżej pochodzi z próby 39 uderzeń na Ultium. <a href="https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Zobacz folder z przykładami</a>.</p>
         </div>
 
         <div class="grid-3">
@@ -369,6 +383,18 @@
                 <div class="example-card-links">
                     <a href="https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples/noraxon-acceleration-event-detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; text-align: center;">Zobacz przykład na GitHubie</a>
                     <a href="https://agensi.io/skills/noraxon-acceleration-event-detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; text-align: center;">Zobacz na Agensi</a>
+                </div>
+            </div>
+
+            <!-- Nowy przykład: adres Agensi to PLACEHOLDER. Potwierdzić slug, gdy listing będzie publiczny. Brak folderu z przykładem na GitHubie; wykres i liczby z próby 39 uderzeń. -->
+            <div class="card" id="example-noraxon-strike-analyzer" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                <div>
+                    <h3>Noraxon Strike Analyzer (Force Plate + IMU)</h3>
+                    <img class="example-plot" src="images/examples/noraxon-strike-force-peaks.png" alt="Wypadkowa siła z platformy siłowej w 39-uderzeniowej próbie bokserskiej na Noraxon Ultium, z zaznaczonymi 39 wykrytymi szczytami i znacznikami czasu kontaktu." width="1820" height="650">
+                    <p style="text-align: left; font-size: 0.95rem; line-height: 1.5;">Gdy liczbę szczytów ustawiono na 39, wszystkie cztery moduły znalazły 39 z 39 uderzeń w próbie bokserskiej: siła szczytowa 497,7–875,4 N, czas kontaktu 0,084–0,205 s, prędkość pięści przy sile maksymalnej 3,50–5,77 m/s, IMU pięści 176,1–441,9 m/s². Autorzy: Dariusz Mosler i Tomasz Góra.</p>
+                </div>
+                <div class="example-card-links">
+                    <a href="https://agensi.io/skills/noraxon-strike-analyzer" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; text-align: center;">Zobacz na Agensi</a>
                 </div>
             </div>
 
@@ -427,6 +453,7 @@
                 <li>Te przykłady mają charakter eksploracyjny i edukacyjny. To nie są pomiary kliniczne ani system wspomagania decyzji klinicznych.</li>
                 <li>Eksport BVH z tego przykładu nie był testowany z OpenSim.</li>
                 <li>Noitom / Axis Studio (Perception Neuron) nie nadaje się do diagnostyki klinicznej.</li>
+                <li>W przykładzie Noraxon Strike Analyzer scałkowana prędkość może dryfować: przyspieszenie jest całkowane od zera na początku każdego okna zdarzenia, IMU zawierają grawitację, a korekcja orientacji nie jest stosowana. Traktuj to jako oszacowanie eksploracyjne, a nie zwalidowaną prędkość ciosu lub kopnięcia.</li>
             </ul>
         </div>
     </section>
