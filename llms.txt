@@ -33,6 +33,8 @@ Each link is the agent-readable Markdown listing on Agensi.
 
 ## Human site
 
+- [MedGemma and the lab dashboard (EN)](https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html): Article on parsing lab files to a local dashboard, then interpreting verified numbers with a local model such as MedGemma 2. Integration not yet tested. Listed also under Publications.
+- [MedGemma i dashboard laboratoryjny (PL)](https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html): Polish version of the same article.
 - [Homepage (EN)](https://biokineticum.com/#ai-agent-skills): English homepage skills section.
 - [Homepage (PL)](https://biokineticum.com/index-pl.html): Polish homepage, including the skills section.
 - [Examples / proof (EN)](https://biokineticum.com/#examples-proof): Real-data examples for all six skills (inputs, outputs, plots). Paid examples have no scripts; the free Video 2D example includes its scripts. Source: https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples

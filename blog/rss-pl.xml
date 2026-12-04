@@ -5,9 +5,17 @@
     <link>https://biokineticum.com/blog/index-pl.html</link>
     <description>Notatki laboratoryjne, telerehabilitacja i omówienia badań dr. hab. Dariusza Moslera.</description>
     <language>pl</language>
-    <lastBuildDate>Sun, 08 Nov 2026 00:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:00:00 +0100</lastBuildDate>
     <managingEditor>biokineticum@proton.me (Dr. hab. Dariusz Mosler)</managingEditor>
     <webMaster>biokineticum@proton.me (Dr. hab. Dariusz Mosler)</webMaster>
+    <item>
+      <title>MedGemma jako lokalny interpretator dashboardu laboratoryjnego</title>
+      <link>https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html</link>
+      <guid isPermaLink="true">https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html</guid>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0100</pubDate>
+      <description>Deterministyczne parsery dają czyste liczby z Biodexu, Noraxona i analizy ruchu na lokalnym dashboardzie. Otwarty lokalny model taki jak MedGemma 2 jest naturalnym silnikiem do interpretacji tych zweryfikowanych wartości — tej integracji jeszcze nie testowaliśmy.</description>
+      <author>biokineticum@proton.me (dr hab. Dariusz Mosler)</author>
+    </item>
     <item>
       <title>Większy bokser, większa siła? Czego nie powie nam sam wynik wyskoku</title>
       <link>https://biokineticum.com/blog/boks-budowa-ciala-sila.html</link>

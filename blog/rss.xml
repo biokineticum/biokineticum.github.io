@@ -5,9 +5,17 @@
     <link>https://biokineticum.com/blog/</link>
     <description>Lab notes, telerehabilitation, and research explainers by Dr. hab. Dariusz Mosler.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 08 Nov 2026 00:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:00:00 +0100</lastBuildDate>
     <managingEditor>biokineticum@proton.me (Dr. hab. Dariusz Mosler)</managingEditor>
     <webMaster>biokineticum@proton.me (Dr. hab. Dariusz Mosler)</webMaster>
+    <item>
+      <title>MedGemma as a local interpreter for lab dashboards</title>
+      <link>https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html</link>
+      <guid isPermaLink="true">https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html</guid>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0100</pubDate>
+      <description>Deterministic parsers put clean Biodex, Noraxon and motion numbers on a local dashboard. An open local model such as MedGemma 2 is a natural engine to interpret those verified values — we have not tested that integration yet.</description>
+      <author>biokineticum@proton.me (Dr. hab. Dariusz Mosler)</author>
+    </item>
     <item>
       <title>Bigger boxers, bigger force? What a jump test can—and cannot—tell us</title>
       <link>https://biokineticum.com/blog/boxing-body-size-force.html</link>
