@@ -38,7 +38,7 @@ Each link is the agent-readable Markdown listing on Agensi.
 - [MedGemma i dashboard laboratoryjny (PL)](https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html): Polish version of the same article.
 - [Homepage (EN)](https://biokineticum.com/#ai-agent-skills): English homepage skills section.
 - [Homepage (PL)](https://biokineticum.com/index-pl.html): Polish homepage, including the skills section.
-- [Examples / proof (EN)](https://biokineticum.com/#examples-proof): Real-data examples for the lab skills (inputs, outputs, plots). The original six have GitHub example folders; the Noraxon Strike Analyzer example is shown on the site. Paid examples have no scripts; the free Video 2D example includes its scripts. Source: https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples
+- [Examples / proof (EN)](https://biokineticum.com/#examples-proof): Real-data examples for all seven lab skills (inputs, outputs, plots). All seven have GitHub example folders, including Noraxon Strike Analyzer. Paid examples have no scripts; the free Video 2D example includes its scripts. Source: https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples
 - [Przykłady na prawdziwych danych (PL)](https://biokineticum.com/index-pl.html#examples-proof): The same examples section in Polish.
 - [Agensi MCP setup](https://www.agensi.io/docs/mcp-setup): How a user connects Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code and other agents.
 
