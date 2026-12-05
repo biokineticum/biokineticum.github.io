@@ -213,7 +213,7 @@
     <section id="ai-agent-skills" class="container" style="padding: 4rem 2rem; scroll-margin-top: 100px;">
         <div class="section-title">
             <h2>AI Agent Skills</h2>
-            <p>Six skills for AI agents on the <a href="https://agensi.io" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Agensi</a> marketplace, built for physiotherapy, sport science and biomechanics. They run locally on your files. Video 2D Joint Angle Extractor is free; the other five are $5 one-time each. The Biokineticum Lab Kit bundle is $19 (was $25) and includes all five paid skills, plus the free video skill.</p>
+            <p>Seven skills for AI agents on the <a href="https://agensi.io" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Agensi</a> marketplace, built for physiotherapy, sport science and biomechanics. They run locally on your files. Video 2D Joint Angle Extractor is free; the other six are $5 one-time each. The Biokineticum Lab Kit bundle is $19 instead of $30 separately and includes all six paid skills, plus the free video skill. Noraxon Strike Analyzer is also sold separately for $5.</p>
         </div>
 
         <div class="grid-3">
@@ -251,6 +251,20 @@
                     <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">Detect candidate acceleration peaks in selected local Noraxon-style CSV or Excel columns.</p>
                 </div>
                 <a href="https://agensi.io/skills/noraxon-acceleration-event-detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 1.5rem; width: 100%; text-align: center;">View on Agensi</a>
+            </div>
+
+            <!-- Also in the Lab Kit bundle; still sold separately for $5. -->
+            <div class="card" id="skill-noraxon-strike-analyzer" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                <div>
+                    <h3>Noraxon Strike Analyzer (Force Plate + IMU)</h3>
+                    <div style="margin-bottom: 1rem;">
+                        <span style="background: var(--primary); color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">$5</span>
+                        <span style="color: var(--text-muted); font-size: 0.85rem;"> one-time</span>
+                    </div>
+                    <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">Slices multi-strike Noraxon Ultium recordings into events from the force plate or IMU, then computes peak force, contact time and integrated velocity, with zero-phase filtering and verification plots.</p>
+                    <p style="text-align: justify; font-size: 0.85rem; line-height: 1.5; color: var(--text-muted);">Built by Dariusz Mosler with Tomasz Góra.</p>
+                </div>
+                <a href="https://www.agensi.io/skills/noraxon-strike-analyzer-force-plate-imu" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 1.5rem; width: 100%; text-align: center;">View on Agensi</a>
             </div>
 
             <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
@@ -294,12 +308,12 @@
                 <div style="flex: 1; min-width: 260px;">
                     <span style="background: var(--primary); color: white; padding: 0.2rem 0.7rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">BUNDLE</span>
                     <h3 style="margin-top: 0.75rem; margin-bottom: 0.75rem;">Biokineticum Lab Kit</h3>
-                    <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">The five paid skills together for $19, plus the free Video 2D Joint Angle Extractor. All six run locally on your files through an AI agent connected to Agensi.</p>
+                    <p style="text-align: justify; font-size: 0.95rem; line-height: 1.5;">All six paid skills together for $19 instead of $30 separately, plus the free Video 2D Joint Angle Extractor. All seven in the bundle run locally on your files through an AI agent connected to Agensi. Each paid skill is also sold separately for $5.</p>
                 </div>
                 <div style="display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 0.85rem; min-width: 200px;">
                     <div>
                         <span style="background: var(--primary); color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">$19</span>
-                        <span style="color: var(--text-muted); text-decoration: line-through; font-size: 0.85rem; margin-left: 0.35rem;">$25</span>
+                        <span style="color: var(--text-muted); font-size: 0.85rem; margin-left: 0.35rem;">instead of $30 separately</span>
                     </div>
                     <a href="https://www.agensi.io/bundles/biokineticum-lab-kit" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; text-align: center;">View the bundle on Agensi</a>
                 </div>
@@ -312,7 +326,7 @@
     <section id="examples-proof" class="container" style="padding: 4rem 2rem; scroll-margin-top: 100px;">
         <div class="section-title">
             <h2>Examples / proof</h2>
-            <p>Real-data usage examples for all six skills are public on GitHub: inputs, outputs and, where the example produced one, plots. Paid-skill folders show results only (no skill scripts). The free Video 2D example also includes its scripts. <a href="https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Browse the examples folder</a>.</p>
+            <p>Real-data usage examples for the lab skills. Examples for the original six skills are public on GitHub: inputs, outputs and, where the example produced one, plots. Paid-skill folders show results only (no skill scripts). The free Video 2D example also includes its scripts. The Noraxon Strike Analyzer example below is from a 39-strike Ultium trial. <a href="https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">Browse the examples folder</a>.</p>
         </div>
 
         <div class="grid-3">
@@ -355,6 +369,18 @@
                 <div class="example-card-links">
                     <a href="https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples/noraxon-acceleration-event-detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; text-align: center;">View example on GitHub</a>
                     <a href="https://agensi.io/skills/noraxon-acceleration-event-detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; text-align: center;">View on Agensi</a>
+                </div>
+            </div>
+
+            <!-- New example. No GitHub examples folder yet; plot and numbers from the 39-strike trial. -->
+            <div class="card" id="example-noraxon-strike-analyzer" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                <div>
+                    <h3>Noraxon Strike Analyzer (Force Plate + IMU)</h3>
+                    <img class="example-plot" src="images/examples/noraxon-strike-force-peaks.png" alt="Force-plate resultant force over a 39-strike Noraxon Ultium punching trial, with the 39 detected peaks and contact-time markers." width="1820" height="650">
+                    <p style="text-align: left; font-size: 0.95rem; line-height: 1.5;">When the peak count was set to 39, all four modules found 39 of 39 strikes in a punching trial: peak force 497.7–875.4 N, contact time 0.084–0.205 s, fist velocity at max force 3.50–5.77 m/s, fist IMU 176.1–441.9 m/s². Built by Dariusz Mosler with Tomasz Góra.</p>
+                </div>
+                <div class="example-card-links">
+                    <a href="https://www.agensi.io/skills/noraxon-strike-analyzer-force-plate-imu" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; text-align: center;">View on Agensi</a>
                 </div>
             </div>
 
@@ -413,6 +439,7 @@
                 <li>These examples are for exploratory and educational use. They are not clinical measurements and not a clinical decision system.</li>
                 <li>The BVH example export has not been tested with OpenSim.</li>
                 <li>Noitom / Axis Studio (Perception Neuron) is not for clinical diagnostics.</li>
+                <li>In the Noraxon Strike Analyzer example, integrated velocity can drift: acceleration is integrated from zero at the start of each event window, the IMUs include gravity, and no orientation correction is applied. Treat it as an exploratory estimate, not a validated punch or kick speed.</li>
             </ul>
         </div>
     </section>
