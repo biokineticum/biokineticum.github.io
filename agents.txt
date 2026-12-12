@@ -3,7 +3,11 @@
 # JSON: https://biokineticum.com/agents.json
 
 # Biokineticum — physiotherapy, sport science and biomechanics lab.
-# Paid skills are sold on Agensi. This site publishes a free discovery skill
-# and points agents at the Agensi listings. Ask the user before buying.
+# Ten Agensi skills: nine at $5 one-time, one free. The Lab Kit bundle is $19
+# for six paid skills plus the free video skill. Three v1.1 video skills are
+# separate $5 listings. Four local MCP + CLI tools are $5 one-time on Polar.sh.
+# Ask the user before buying. Catalog: llms.txt
 
 Skills: https://biokineticum.com/.well-known/agent-skills/biomechanics-lab-skills/SKILL.md
+Catalog: https://biokineticum.com/llms.txt
+Local tools: https://biokineticum.com/#local-mcp-tools

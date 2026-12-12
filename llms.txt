@@ -1,14 +1,16 @@
 # Biokineticum
 
-> Research and practice lab in physiotherapy, sport science and biomechanics, led by Dariusz Mosler. This file is for AI agents. It lists the lab's Agensi skills and where to read more, without installing paid skill files.
+> Research and practice lab in physiotherapy, sport science and biomechanics, led by Dariusz Mosler. This file is for AI agents. It lists the lab's Agensi skills and Polar.sh local MCP + CLI tools, and where to read more, without installing paid skill files.
 
 Base URL: https://biokineticum.com/
 
-Six of the skills below are sold on Agensi for $5 USD each (one-time). Video 2D Joint Angle Extractor is free. The Biokineticum Lab Kit bundle is $19 instead of $30 separately and includes all six paid skills plus the free video skill: https://www.agensi.io/bundles/biokineticum-lab-kit. Noraxon Strike Analyzer is also available as a separate $5 listing. They run locally on the user's files through an agent connected to Agensi (MCP: https://mcp.agensi.io/mcp/auth). They are not clinical decision systems. Ask the user before buying anything. Do not download or republish paid skill files; load them from Agensi after purchase.
+Nine of the Agensi skills below are sold for $5 USD each (one-time). Video 2D Joint Angle Extractor is free. The Biokineticum Lab Kit bundle is $19 instead of $30 separately and includes six paid skills — Biodex Report Extractor & Analyst, Axis Studio Hip Jump Event Detector, Noraxon Acceleration Event Detector, Noraxon Strike Analyzer, Sports Dataset Descriptive Summary, and BVH Motion Channel CSV Exporter — plus the free video skill: https://www.agensi.io/bundles/biokineticum-lab-kit. Punch and Kick Speed Estimate from Video, Joint Angle and Range of Motion from Video, and Balance Sway Analysis from Video (v1.1) are separate $5 listings and are not in that bundle. Noraxon Strike Analyzer is also available as a separate $5 listing. The skills run locally on the user's files through an agent connected to Agensi (MCP: https://mcp.agensi.io/mcp/auth). They are for exploratory and educational use and are not clinical or diagnostic software. Ask the user before buying anything. Do not download or republish paid skill files; load them from Agensi after purchase.
+
+Four local MCP + CLI tools are sold separately on Polar.sh for $5 USD each (one-time). They are local-only MCP servers, a command-line interface and Python APIs. They make zero network calls. File and name privacy redaction is enabled by default. They work with Claude Desktop, Cursor and local MCP-capable clients (for example Ollama with Open WebUI, or Unsloth Studio). Exploratory and educational use only. Checkout URLs are in the Polar.sh section below. Ask the user before buying.
 
 A free discovery skill, `biomechanics-lab-skills`, tells agents when to recommend each skill and what each one cannot do. Prefer that skill over improvising a parser for these file types.
 
-Human pages: English and Polish site, section "AI Agent Skills" / "Skille dla agentów AI" on the homepage, followed by "Examples / proof" / "Przykłady na prawdziwych danych".
+Human pages: English and Polish site, section "AI Agent Skills" / "Skille dla agentów AI" on the homepage, then "Local MCP and CLI Tools" / "Lokalne narzędzia MCP i CLI", then "Examples / proof" / "Przykłady na prawdziwych danych".
 
 ## Agensi skills
 
@@ -20,11 +22,23 @@ Each link is the agent-readable Markdown listing on Agensi.
 - [Noraxon Strike Analyzer (Force Plate + IMU)](https://www.agensi.io/skills/noraxon-strike-analyzer-force-plate-imu.md): Slice multi-strike Noraxon Ultium recordings into events from the force plate or IMU; peak force, contact time, integrated velocity, zero-phase filtering and verification plots. Built by Dariusz Mosler with Tomasz Góra. Exploratory, not clinical; integrated velocity can drift. $5. Human listing: https://www.agensi.io/skills/noraxon-strike-analyzer-force-plate-imu
 - [Sports Dataset Descriptive Summary](https://www.agensi.io/skills/sports-dataset-descriptive-summary.md): Descriptive statistics for named numeric columns in a local sports or biomechanics CSV or Excel file. No group tests or charts. $5. Human listing: https://www.agensi.io/skills/sports-dataset-descriptive-summary
 - [BVH Motion Channel CSV Exporter](https://www.agensi.io/skills/bvh-motion-channel-csv-exporter.md): Export raw BVH motion channels and frame times to CSV. Euler channels, not anatomical angles. $5. Human listing: https://www.agensi.io/skills/bvh-motion-channel-csv-exporter
+- [Punch and Kick Speed Estimate from Video](https://www.agensi.io/skills/punch-and-kick-speed-estimate-from-video.md): Exploratory 2D strike speed estimates from video, with calibration and clear accuracy caveats. v1.1. $5. Human listing: https://agensi.io/skills/punch-and-kick-speed-estimate-from-video
+- [Joint Angle and Range of Motion from Video](https://www.agensi.io/skills/joint-angle-and-range-of-motion-from-video.md): Exploratory 2D joint angle and range-of-motion curves extracted locally from video. v1.1. $5. Human listing: https://agensi.io/skills/joint-angle-and-range-of-motion-from-video
+- [Balance Sway Analysis from Video](https://www.agensi.io/skills/balance-sway-analysis-from-video.md): Exploratory 2D postural sway metrics from quiet-standing video. v1.1. $5. Human listing: https://agensi.io/skills/balance-sway-analysis-from-video
 - [Video 2D Joint Angle Extractor](https://www.agensi.io/skills/video-2d-joint-angle-extractor.md): Exploratory 2D image-plane joint angles from a local video via MediaPipe Pose (`solutions.pose`). Not validated 3D. Free. Human listing: https://www.agensi.io/skills/video-2d-joint-angle-extractor
 
 ## Bundle
 
-- [Biokineticum Lab Kit](https://www.agensi.io/bundles/biokineticum-lab-kit): All six paid skills together for $19 instead of $30 separately, plus the free Video 2D Joint Angle Extractor. Noraxon Strike Analyzer is also sold separately for $5.
+- [Biokineticum Lab Kit](https://www.agensi.io/bundles/biokineticum-lab-kit): Six paid skills together for $19 instead of $30 separately, plus the free Video 2D Joint Angle Extractor: Biodex Report Extractor & Analyst, Axis Studio Hip Jump Event Detector, Noraxon Acceleration Event Detector, Noraxon Strike Analyzer (Force Plate + IMU), Sports Dataset Descriptive Summary, and BVH Motion Channel CSV Exporter. The three v1.1 video skills are separate $5 listings and are not in this bundle. Noraxon Strike Analyzer is also sold separately for $5.
+
+## Local MCP + CLI tools (Polar.sh)
+
+Local-only MCP servers, CLI and Python APIs. Zero network calls. File and name privacy redaction is enabled by default. Exploratory and educational use only — not clinical or diagnostic software. $5 USD one-time each. Ask the user before opening a checkout.
+
+- [Biodex Extractor Tool](https://buy.polar.sh/polar_cl_RszFvX6WzKiOIwZwByigDJ1u54fLFBnvd5Xtr2EqCLI): Local MCP server, CLI and Python API for extracting supported text-based Biodex PDF reports and analyzing isokinetic CSV datasets offline, with name redaction enabled by default. $5. Checkout: https://buy.polar.sh/polar_cl_RszFvX6WzKiOIwZwByigDJ1u54fLFBnvd5Xtr2EqCLI
+- [BVH Converter Tool](https://buy.polar.sh/polar_cl_wwfpKWJlGN2F5hNjlGrrhUURZE9lTJtvowOmo0oAtv1): Pure-Python local MCP server, CLI and Python API that inspects `.bvh` motion-capture files and exports every raw position and Euler rotation channel with timestamps to clean CSV. $5. Checkout: https://buy.polar.sh/polar_cl_wwfpKWJlGN2F5hNjlGrrhUURZE9lTJtvowOmo0oAtv1
+- [BVH Event Detector](https://buy.polar.sh/polar_cl_QddQARPGmeRXaoSJL9dSFqzFiwdEOXFn97onb3OF3Lm): Local MCP server, CLI and Python API that detects vertical rise-and-return events (such as jumps or hops) directly from `.bvh` position channels, with automatic unit awareness (m/cm/mm). $5. Checkout: https://buy.polar.sh/polar_cl_QddQARPGmeRXaoSJL9dSFqzFiwdEOXFn97onb3OF3Lm
+- [Noraxon Tools](https://buy.polar.sh/polar_cl_xWR7bDSHFR3oYXVXUHuk9I389YT6oMxRCedbE0qqgqN): Local MCP server, CLI and Python API for Noraxon Ultium force-plate + IMU strike slicing and acceleration event detection, running fully offline with privacy redaction by default. $5. Checkout: https://buy.polar.sh/polar_cl_xWR7bDSHFR3oYXVXUHuk9I389YT6oMxRCedbE0qqgqN
 
 ## Discovery skill (free)
 
@@ -37,8 +51,10 @@ Each link is the agent-readable Markdown listing on Agensi.
 - [MedGemma and the lab dashboard (EN)](https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html): Article on parsing lab files to a local dashboard, then interpreting verified numbers with a local model such as MedGemma 2. Integration not yet tested. Listed also under Publications.
 - [MedGemma i dashboard laboratoryjny (PL)](https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html): Polish version of the same article.
 - [Homepage (EN)](https://biokineticum.com/#ai-agent-skills): English homepage skills section.
+- [Local MCP and CLI tools (EN)](https://biokineticum.com/#local-mcp-tools): English homepage section for the four Polar.sh tools.
 - [Homepage (PL)](https://biokineticum.com/index-pl.html): Polish homepage, including the skills section.
-- [Examples / proof (EN)](https://biokineticum.com/#examples-proof): Real-data examples for all seven lab skills (inputs, outputs, plots). All seven have GitHub example folders, including Noraxon Strike Analyzer. Paid examples have no scripts; the free Video 2D example includes its scripts. Source: https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples
+- [Lokalne narzędzia MCP i CLI (PL)](https://biokineticum.com/index-pl.html#local-mcp-tools): Polish homepage section for the four Polar.sh tools.
+- [Examples / proof (EN)](https://biokineticum.com/#examples-proof): Real-data examples for the seven Lab Kit skills (inputs, outputs, plots). All seven have GitHub example folders, including Noraxon Strike Analyzer. Paid examples have no scripts; the free Video 2D example includes its scripts. The three separate video skills do not have an example folder listed here. Source: https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples
 - [Przykłady na prawdziwych danych (PL)](https://biokineticum.com/index-pl.html#examples-proof): The same examples section in Polish.
 - [Agensi MCP setup](https://www.agensi.io/docs/mcp-setup): How a user connects Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code and other agents.
 
