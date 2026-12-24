@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import datetime
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://biokineticum.com"
 TODAY = datetime.date.today().isoformat()
+
 
 EXCLUDE_SUBSTRINGS = ("backup",)
 EXCLUDE_NAMES = {"english.html"}
@@ -45,12 +47,19 @@ def should_exclude(path: Path) -> bool:
 
 
 def lastmod_for(path: Path) -> str:
-    if path.name in CORE or path.name.startswith("article-") or path.name.startswith("artykul-"):
-        return TODAY
+    """Date (YYYY-MM-DD) of the file's last git commit; today if the file is untracked."""
+    rel = path.relative_to(ROOT).as_posix()
     try:
-        return datetime.date.fromtimestamp(path.stat().st_mtime).isoformat()
+        out = subprocess.run(
+            ["git", "log", "-1", "--format=%cs", "--", rel],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        ).stdout.strip()
     except OSError:
-        return TODAY
+        out = ""
+    return out or TODAY
 
 
 def loc_for(path: Path) -> str:
@@ -95,7 +104,7 @@ def collect_urls():
     blog_html = sorted(blog_dir.glob("*.html")) if blog_dir.is_dir() else []
 
     home = f"{SITE}/"
-    urls.append((home, TODAY, "weekly", "1.0"))
+    urls.append((home, lastmod_for(ROOT / "index.html"), "weekly", "1.0"))
     seen.add(home)
 
     for path in root_html + blog_html:
