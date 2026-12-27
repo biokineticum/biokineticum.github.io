@@ -46,6 +46,11 @@ Local-only MCP servers, CLI and Python APIs. Zero network calls. File and name p
 - [Agent Skills discovery index](https://biokineticum.com/.well-known/agent-skills/index.json): Machine-readable index (agentskills.io discovery 0.2.0).
 - [GitHub: biokineticum/biomechanics-lab-skills](https://github.com/biokineticum/biomechanics-lab-skills): Public source of the free discovery skill. Install with `npx skills add biokineticum/biomechanics-lab-skills`.
 
+## Independent QA / testing service
+
+- [Independent testing of motion-analysis tools (EN)](https://biokineticum.com/pricing-en.html#independent-qa): Independent, fixed-scope checks of tools, repositories and workflows from other labs and developers that turn video, wearables or motion files into movement numbers, such as gait and running-form apps, exercise-form tools, pose-estimation pipelines, BVH, C3D or OpenSim converters, and biomechanics GitHub repositories. The client names the tool, its version and the claim to check. Inputs are public or consented and non-identifiable; no synthetic data and no identifiable or clinical recordings. Metrics (for example row counts, timestamps, event timing, joint-angle ranges, step or rep counts) and pass/fail tolerances are agreed in advance. The result is a short report with inputs and versions, differences per metric, failure cases and a pass/fail verdict. Scope, fee and acceptance criteria are agreed in writing before work starts. Exploratory and educational testing of measurement agreement only; not a clinical validation, certification or medical assessment. Contact: https://biokineticum.com/contact-en.html . Public examples: https://github.com/biokineticum/biomechanics-lab-skills/tree/main/examples
+- [Niezależne testowanie narzędzi do analizy ruchu (PL)](https://biokineticum.com/cennik.html#independent-qa): The same service described in Polish. Contact: https://biokineticum.com/contact.html
+
 ## Human site
 
 - [MedGemma and the lab dashboard (EN)](https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html): Article on parsing lab files to a local dashboard, then interpreting verified numbers with a local model such as MedGemma 2. Integration not yet tested. Listed also under Publications.
