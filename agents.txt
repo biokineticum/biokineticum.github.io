@@ -11,3 +11,5 @@
 Skills: https://biokineticum.com/.well-known/agent-skills/biomechanics-lab-skills/SKILL.md
 Catalog: https://biokineticum.com/llms.txt
 Local tools: https://biokineticum.com/#local-mcp-tools
+Independent QA: https://biokineticum.com/pricing-en.html#independent-qa
+Independent QA (PL): https://biokineticum.com/cennik.html#independent-qa
