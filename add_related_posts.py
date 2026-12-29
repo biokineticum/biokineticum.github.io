@@ -45,6 +45,7 @@ MANUAL = {
     "imu-strike-diagnostics": ["imu-tkd-forms-diagnosis", "markerless-telerehabilitation-rom", "kinesiology-analyzer-lab-reports", "effective-distance-punch-impact"],
     "myofascial-trigger-points-healthcare": ["kinesiology-taping-facial-nerve", "evidence-based-telerehabilitation", "icf-disability-support-benefit-poland", "markerless-telerehabilitation-rom"],
     "martial-arts-bibliotherapy-aggression": ["judo-agonology-mental-health-public-health", "kicking-force-aggression-sex-age", "karate-preschool-girls-school-readiness", "paralympic-karate-rule-defining"],
+    "handgrip-strength-cardiac-rehabilitation-mi": ["knee-strength-balance-vision", "repeated-thermal-stress-sauna-young-men", "kinesiology-taping-facial-nerve", "myofascial-trigger-points-healthcare"],
     "knee-strength-balance-vision": ["postural-stability-semi-open-prisoners", "markerless-telerehabilitation-rom", "body-control-collision-vertical-obstacle-age", "repeated-thermal-stress-sauna-young-men"],
 }
 
