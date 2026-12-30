@@ -53,6 +53,8 @@ Local-only MCP servers, CLI and Python APIs. Zero network calls. File and name p
 
 ## Human site
 
+- [Handgrip strength before and after cardiac rehabilitation (EN)](https://biokineticum.com/blog/handgrip-strength-cardiac-rehabilitation-mi.html): Single-arm study of 31 patients after myocardial infarction. Preliminary findings, with no control group.
+- [Siła chwytu przed rehabilitacją kardiologiczną i po niej (PL)](https://biokineticum.com/blog/sila-chwytu-rehabilitacja-kardiologiczna-zawal.html): Polish version of the same article.
 - [MedGemma and the lab dashboard (EN)](https://biokineticum.com/blog/medgemma-local-ai-lab-dashboard.html): Article on parsing lab files to a local dashboard, then interpreting verified numbers with a local model such as MedGemma 2. Integration not yet tested. Listed also under Publications.
 - [MedGemma i dashboard laboratoryjny (PL)](https://biokineticum.com/blog/medgemma-lokalne-ai-dashboard-laboratorium.html): Polish version of the same article.
 - [Homepage (EN)](https://biokineticum.com/#ai-agent-skills): English homepage skills section.
